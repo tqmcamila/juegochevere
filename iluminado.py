@@ -2,17 +2,15 @@ import random
 import os
 import time
 
-nivel_actual = 1
+nivel_actual = 0
 indice_pregunta = 0
 
-jugando = True
 
 comodin_meditar = True
 comodin_maestro = True
 comodin_intuicion = True
 
-premios = {
-    -3: "Ceguera Total del Ego (Atrapado en el orgullo y el conflicto)",
+premios = {-3: "Ceguera Total del Ego (Atrapado en el orgullo y el conflicto)",
     -2: "Esclavo del Qué Dirán (Vives buscando aprobación externa)",
     -1: "Apego al Control (Estrés por querer que todo salga a tu manera)",
      0: "Piloto Automático (Punto de partida: reaccionas sin darte cuenta)",
@@ -25,8 +23,7 @@ premios = {
      7: "Equilibrio ante los Extremos (Premio: Estabilidad en el éxito y el fracaso)",
      8: "Libertad del Control (Premio: Confianza natural en el proceso de la vida)",
      9: "Sabiduría Cotidiana (Premio: Paz profunda y armonía con los demás)",
-    10: "Plenitud Natural (Premio Mayor: Autenticidad pura, simple y libre)"
-}
+    10: "Plenitud Natural (Premio Mayor: Autenticidad pura, simple y libre)"}
 
 pregunta_1 = {"texto": "Llevas semanas planeando un viaje, pero llueve fuerte y se cancela el transporte. ¿Qué haces?",
     "opciones": {
@@ -147,20 +144,20 @@ print("""
 Este no es el típico juego de '¿Quién quiere ser millonario?'.
 Aquí no vienes a acumular dinero ni a demostrar cuánto sabes,
 sino a descubrir cómo reaccionas ante la vida y qué tanto logras
-soltar el ego para alcanzar la armonía interior y conectar con tú ser.
+soltar el ego para alcanzar la armonía interior y conectar con tu ser.
 
 REGLAS DEL JUEGO:
 1. NO HAY RESPUESTAS 'BUENAS' O 'MALAS': Cada situación de la vida
    cotidiana tiene 4 formas de reaccionar. Según lo que elijas:
    - Si fluyes y sueltas el control -> SUBES de nivel de consciencia.
-   - Si te esfuerzas demasiado por quedar bien -> TE MANTIENES igual.
+   - Si reaccionas con esfuerzo neutro o duda -> TE MANTIENES igual.
    - Si reaccionas desde el orgullo, el miedo o el ego -> BAJAS de nivel.
 
 2. TUS 3 COMODINES (Solo puedes usar cada uno una vez):
    - [1] Meditar: Que elimina las 2 reacciones más impulsivas.
    - [2] Consejo de El Maestro: Te da una reflexión para guiarte.
-   - [3] Consultar la Intuición: Te muestra qué haría la mayoría por estrés,
-   por actuar sin pensar o respondiendo con el Ego.
+   - [3] Consultar la Intuición: Te muestra qué haría la mayoría 
+   por estrés,por actuar sin pensar o respondiendo con el Ego.
 
 3. EL ARTE DE SABER DETENERSE ('RETIRARSE'):
    - En cualquier momento puedes escribir 'RETIRARSE' para terminar el
@@ -239,7 +236,7 @@ while indice_pregunta < 10:
         time.sleep(1)
 
 os.system("cls")
-print("Fin del recorrido.")
+print("Fin del TAO.")
 print("Nivel final:", nivel_actual)
 
 if nivel_actual >= 7:
